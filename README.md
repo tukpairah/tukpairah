@@ -8,7 +8,13 @@ BSc Computer Science
 
 ### Tech Stack
 
-<img src="https://skillicons.dev/icons?i=py,java,js,html,css,react,wordpress,vscode" height="48" /> <img src="assets/claude.svg" height="48" />
+<img src="https://skillicons.dev/icons?i=py,java,js,vscode" height="48" /> <img src="assets/claude.svg" height="48" />
+
+
+### Currently Learning
+
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
 
 ### Languages
 
